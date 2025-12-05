@@ -1,0 +1,14 @@
+C:\Users\Luqma\Documents\PathFinderAssessment\PathFinderAssessment\bin\Debug\net10.0\PathFinderAssessment.exe
+C:\Users\Luqma\Documents\PathFinderAssessment\PathFinderAssessment\bin\Debug\net10.0\PathFinderAssessment.deps.json
+C:\Users\Luqma\Documents\PathFinderAssessment\PathFinderAssessment\bin\Debug\net10.0\PathFinderAssessment.runtimeconfig.json
+C:\Users\Luqma\Documents\PathFinderAssessment\PathFinderAssessment\bin\Debug\net10.0\PathFinderAssessment.dll
+C:\Users\Luqma\Documents\PathFinderAssessment\PathFinderAssessment\bin\Debug\net10.0\PathFinderAssessment.pdb
+C:\Users\Luqma\Documents\PathFinderAssessment\PathFinderAssessment\obj\Debug\net10.0\PathFinderAssessment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Luqma\Documents\PathFinderAssessment\PathFinderAssessment\obj\Debug\net10.0\PathFinderAssessment.AssemblyInfoInputs.cache
+C:\Users\Luqma\Documents\PathFinderAssessment\PathFinderAssessment\obj\Debug\net10.0\PathFinderAssessment.AssemblyInfo.cs
+C:\Users\Luqma\Documents\PathFinderAssessment\PathFinderAssessment\obj\Debug\net10.0\PathFinderAssessment.csproj.CoreCompileInputs.cache
+C:\Users\Luqma\Documents\PathFinderAssessment\PathFinderAssessment\obj\Debug\net10.0\PathFinderAssessment.dll
+C:\Users\Luqma\Documents\PathFinderAssessment\PathFinderAssessment\obj\Debug\net10.0\refint\PathFinderAssessment.dll
+C:\Users\Luqma\Documents\PathFinderAssessment\PathFinderAssessment\obj\Debug\net10.0\PathFinderAssessment.pdb
+C:\Users\Luqma\Documents\PathFinderAssessment\PathFinderAssessment\obj\Debug\net10.0\PathFinderAssessment.genruntimeconfig.cache
+C:\Users\Luqma\Documents\PathFinderAssessment\PathFinderAssessment\obj\Debug\net10.0\ref\PathFinderAssessment.dll
