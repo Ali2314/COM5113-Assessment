@@ -9,6 +9,7 @@ namespace PathFinderAssessment
         public bool FindPath(int[,] map, Coord start, Coord goal, ref LinkedList<Coord> path)
         {
             Stack<SearchNode> openList = new Stack<SearchNode>();
+            // Stores the visited nodes so doesn't visit them twice
             LinkedList<SearchNode> closedList = new LinkedList<SearchNode>();
 
             SearchNode startNode = new SearchNode(start, null);
@@ -18,18 +19,23 @@ namespace PathFinderAssessment
 
             int rows = map.GetLength(0);
             int columns = map.GetLength(1);
+            // Depth limit prevents it from infinitely exploring
             int depthLimit = rows * columns;
 
+            // Continues until the stack is empty
             while (!openList.IsEmpty)
             {
+                // Takes top node from the stack
                 SearchNode currentNode = openList.Pop();
 
+                // Stops the search if goal is found
                 if (currentNode.Position.Equals(goal))
                 {
                     goalNode = currentNode;
                     break;
                 }
 
+                // Marks explored nodes
                 closedList.PushBack(currentNode);
 
                 if (currentNode.Depth >= depthLimit)
@@ -37,6 +43,7 @@ namespace PathFinderAssessment
                     continue;
                 }
 
+                // Generates the valid neighbouring cells
                 List<Coord> successors = SearchUtilities.GenerateSuccessors(currentNode.Position, map);
 
                 // Add in reverse order so the stack processes N, E, S, W.
@@ -83,5 +90,6 @@ namespace PathFinderAssessment
 
             return false;
         }
+
     }
 }
